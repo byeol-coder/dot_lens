@@ -12,9 +12,9 @@ import "@fontsource/ibm-plex-mono/500.css";
 import { AppShell } from "@/components/AppShell";
 
 export const metadata: Metadata = {
-  title: "Dot Lens | Dot Pad Classroom Operating Platform",
+  title: "Dot Lens | Student Learning Path",
   description:
-    "Dot Lens is the end-to-end platform for creating, reviewing, and delivering tactile lessons to Dot Pad devices — for blind and low-vision students worldwide.",
+    "Dot Lens helps students explore tactile lessons independently with Dot Pad, braille, and audio guidance.",
 };
 
 export default function RootLayout({
@@ -24,7 +24,7 @@ export default function RootLayout({
 }) {
   const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="ko" suppressHydrationWarning>
       <body>
         <AppShell>{children}</AppShell>
         {/* Dot Pad Web SDK bridge — registers a real device when on Chrome/Edge. */}

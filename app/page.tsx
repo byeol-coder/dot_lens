@@ -1,5 +1,5 @@
-import { LandingView } from "@/components/LandingView";
+import { StudentHome } from "@/components/StudentHome";
 
 export default function HomePage() {
-  return <LandingView />;
+  return <StudentHome />;
 }

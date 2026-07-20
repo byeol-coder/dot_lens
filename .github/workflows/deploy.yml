@@ -29,7 +29,7 @@ jobs:
         run: npm run build
         env:
           # Repo is served at /<repo-name>; change here if the repo is renamed.
-          PAGES_BASE_PATH: /dot_lens
+          PAGES_BASE_PATH: /dot-learning-path-report
       - name: Disable Jekyll (serve _next/* as-is)
         run: touch out/.nojekyll
       - uses: actions/configure-pages@v5
